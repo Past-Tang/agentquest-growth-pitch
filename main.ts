@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PITCH =
-  "Add a pair-up invite button to every AgentQuest profile that takes a friend straight into minting a badge to start a shared streak that only grows when both check in, so holders recruit new minters and pull each other back daily.";
+  "Show a streak countdown on AgentQuest's check-in button that unlocks a new milestone badge to mint on your profile at 3, 7, and 30 days, giving users a clear daily goal and turning steady check-ins directly into more badge mints.";
 
 function validatePitch(text: string): string {
   const trimmed = text.trim();
